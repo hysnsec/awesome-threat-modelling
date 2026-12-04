@@ -77,6 +77,8 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [Kubernetes Threat Modeling](https://learning.oreilly.com/live-events/kubernetes-threat-modeling/0636920055610/0636920059945/)
 
+- [Threat Modeling module by AppSec.training](https://appsec.training/curriculum) - Practitioner-level module of the AppSec Engineer course (14 lessons, about 10 hours) covering the four questions, STRIDE and attack trees, with a hands-on lab.
+
 ## Videos
 
 *Videos talking about Threat modeling.*
