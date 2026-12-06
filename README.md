@@ -267,6 +267,8 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 - [PyTM](https://github.com/izar/pytm) - PyTM is an open source project providing a library for threat modeling with code. Describe your system using OO syntax (object.property = value) and have your threat modeling report automatically generated. 100+ threats currently supported.
 
+- [MITRE CVE AWG Records MCP](https://github.com/theluckystrike/mitre-cve-awg-records-mcp) - Free zero-key MCP server for looking up official MITRE CVE 5.0 records, CWE mappings, and affected product versions.
+
 - [MAL](https://mal-lang.org) - MAL is an open source project that supports creation of cyber threat modeling systems and attack simulations. 
 
 - [Threagile](https://github.com/Threagile/threagile) - Threagile is an open-source toolkit for agile threat modeling
